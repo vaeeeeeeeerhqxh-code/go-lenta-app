@@ -1,0 +1,15 @@
+{
+  "name": "golenta-order",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Приём заявок GO LENTA для приложения и сайта",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node dev.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1"
+  }
+}

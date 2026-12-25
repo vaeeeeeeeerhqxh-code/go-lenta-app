@@ -1,0 +1,17 @@
+# Local tooling
+.freebuff/
+.cloud-attachments/
+*.png
+
+# Flutter
+go_lenta_app/build/
+go_lenta_app/.dart_tool/
+go_lenta_app/.idea/
+go_lenta_app/.flutter-plugins-dependencies
+
+# Server
+server/node_modules/
+server/.vercel/
+server/.env
+server/.env.local
+server/.env.*.local
